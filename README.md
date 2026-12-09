@@ -23,6 +23,7 @@ The deck follows a job interview from start to finish:
 - Press **F** for full screen. 按 **F** 進入全螢幕。
 - Use the **right / left arrow keys** (or a presentation clicker) to move forward and back. Many slides reveal content one click at a time. 用方向鍵或翻頁筆前進／後退，許多頁面每按一次會多出一段內容。
 - Press **N** to show the speaker notes (English and Chinese). 按 **N** 可看講稿備註（中英文）。
+- Press **P** to open the presenter view in a new window: speaker notes, next-slide preview, slide and click counter, elapsed time and clock. Put that window on your laptop screen and the deck on the projector; turning pages in either window moves both. **B** in the presenter view blacks out the projector. If the pop-up is blocked, open the deck address with `?presenter` at the end. 按 **P** 會另開「簡報者檢視」視窗（講稿、下一頁預覽、頁數與點擊數、經過時間、時鐘）。把這個視窗放在筆電螢幕、簡報放在投影幕，任一邊翻頁兩邊都會同步；在簡報者視窗按 **B** 可讓投影幕變黑。如果彈出視窗被擋，可在網址最後加上 `?presenter` 開啟。
 - Some slides contain YouTube videos; click the picture to play. 部分頁面有 YouTube 影片，點擊畫面播放。
 
 ## Files / 檔案
